@@ -1,20 +1,35 @@
 @import "tailwindcss";
 
-/* Sayt orqa foni va prokrutka (scroll) dizayni */
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
 body {
   margin: 0;
   padding: 0;
-  background-color: #030303;
+  background-color: #050505;
   overflow-x: hidden;
+  /* Kursor yashirilmaydi, standart mishka ko'rinadi */
 }
 
-::-webkit-scrollbar {
-  width: 8px;
+/* Modal oyna uchun professional scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 5px;
 }
-::-webkit-scrollbar-track {
-  background: #000;
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
 }
-::-webkit-scrollbar-thumb {
-  background: #1e3a8a;
-  border-radius: 10px;
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 5px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Videolarni bosganda standart ramkalarni yo'q qilish */
+iframe, video {
+  border: none;
+  outline: none;
 }
